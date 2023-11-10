@@ -1,5 +1,5 @@
-   |S.I NO   |    ROLL NO     |   NAME           |     USN              |      EMAIL_ID                         |
-   | 1.      |      466       |BHOOMIKA HOTAGI   |01FE23BAR035          |     01fe23bar035@kletech.ac.in        |
-   | 2.      |      451       |MANOJ             |O1FE23BCV071          |     01fe23bcv071@kletech.ac.in        |
-   | 3.      |      439       |PRERANA           |01FE23bme109          |     01fe23bme102@kletech.ac.in        |                
-   | 4.      |     432        |ANAND NEERALAGI   |01FE23BME102          |     01fe23bme102@kletech.ac.in        |
+   |S.I NO   |    ROLL NO     |   NAME                     |     USN              |      EMAIL_ID                         |
+   | 1.      |      466       |BHOOMIKA HOTAGI             |01FE23BAR035          |     01fe23bar035@kletech.ac.in        |
+   | 2.      |      451       |MANOJ                       |O1FE23BCV071          |     01fe23bcv071@kletech.ac.in        |
+   | 3.      |      439       |PRERANA                     |01FE23bme109          |     01fe23bme102@kletech.ac.in        |                
+   | 4.      |     432        |ANAND SHIVANAND NEERALAGI   |01FE23BME102          |     01fe23bme102@kletech.ac.in        |
