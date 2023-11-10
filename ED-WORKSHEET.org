@@ -1,4 +1,5 @@
 |SINO.|Questions|Anwers|
-|1.|||
-|2.|||
+|1.|The Bot is dedicated to what?|Drawing Pattern.|
+|2.|Why do we use the bot?|To create different patterns.|
+|3.|
 
