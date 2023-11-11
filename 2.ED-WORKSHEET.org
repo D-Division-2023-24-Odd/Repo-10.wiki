@@ -1,5 +1,12 @@
 |SINO.|Questions|Anwers|
 |1.|The Bot is dedicated to what?|Drawing Pattern.|
 |2.|Why do we use the bot?|To create different patterns.|
-|3.|
+|3.|How many patterns can  be drawn using the Pattern Drawing bot?|One pattern percycle|
+|4.|how many patterns can be drawn using the pattern drawing bot?|It has to draw Multiple pattern |
+|5.|What are the colours used in the pattern drawing bot?|three colours|
+|6.|what is the shape of the drawing bot?|square in shape.|
+|7.|What is the measurements of the pattern drawing bot?|2ft*2ft*2ft|
+|8.|What is the material used for the base of the pattern drawing bot?|Cardboard/plywood.|
+|9.|
+|10.|
 
