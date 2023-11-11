@@ -1,4 +1,4 @@
 |SI.NO|NAME|ROLLNO| USN|YOUTUBE LINK|COMPONENTS USED                                                                        ||MECHANISM|
 |     |    |      |       |             |ELECTRIC|MECHANICAL| 
 |1 . |Bhoomika Hotagi|466|01FE23BAR035|http://youtube/PBkwgaEli7w?si=kflT1HXfLBtwl9eA|#2DCgeared motors,motor speed control circuit,power up with 5v.|Acrylic or cardboard CD,4 mount screw as stand,iron wire pens.||
-|2.|manoj|451|01FE23BCV071|
+|2.||||
