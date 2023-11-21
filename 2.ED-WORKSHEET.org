@@ -7,6 +7,8 @@
 |6.|what is the shape of the drawing bot?|square in shape.|
 |7.|What is the measurements of the pattern drawing bot?|2ft*2ft*2ft|
 |8.|What is the material used for the base of the pattern drawing bot?|Cardboard/plywood.|
-|9.|
-|10.|
+|9.|How many number of pens are used in the pattern drawing bot?|one|
+|10.|How many motors are used in the pattern drawing bot?|2 motors|
+|11.|How much of voltage supply is used in  the pattern drawing bot?|12 volts|
+|12.|
 
