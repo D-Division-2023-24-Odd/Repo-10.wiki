@@ -29,8 +29,29 @@
 			
 			
 |Problem Definition 3|			
-|The Pattern Drawing is a Semi-Automised Bot, Which is able to Draw Multiple  Patterns, Drawings, Designs etc. The Machine is having a Rectangle Basewhich is made up of Plywood or Cardboard.the machine was invented for the first time in Fifteenth Century .It is a Ecofriendly and it is useful for the Future Generation. It works Fast without any Disturbance and works More Efficiently. It provides Legimate Benefits to us.It is a light weight machine.It is having 2ft* 2Ft*2Ft measurements.It can draw one pattern per cycle.It is connected to 2-3 DC Motors.It is connected to 5 volt supply.The pattern drawing Machine can draw only in Three colours.The weight of the Bot should not exceed 5kg. The cost of the Pattern Drawing bot should not exceed more than 5000 Rupees.The Machine takes 4-5 Minutes to complete one pattern.|			
+|The Pattern Drawing is a Semi-Automised Bot, Which is able to Draw Multiple  Patterns, Drawings, Designs etc. The Machine is having a Rectangle Basewhich is made up of Plywood or Cardboard.the machine was invented for the first time in Fifteenth Century .It is a Ecofriendly and it is useful for the Future Generation. It works Fast without any Disturbance and works More Efficiently. It provides Legimate Benefits to us.It is a light weight machine.It is having 2ft* 2Ft*2Ft measurements.It can draw one pattern per cycle.It is connected to 2-3 DC Motors.It is connected to 5 volt supply.The pattern drawing Machine can draw only in Three colours.The weight of the Bot should not exceed 5kg. The cost of the Pattern Drawing bot should not exceed more than 5000 Rupees. The Machine takes 4-5 Minutes to complete one pattern.|			
 			
+                         |Activity 1|		
+  |Team X|	Functions from User Perspective	|Functions from Designer perspective|
+  |1|                    |To draw unique patterns |Switch on the machine.|
+  |2|                                             |Hold the pen.|
+  |3|                                             |Hold the paper.|
+  |4|                                             |Adjust the position of pen on paper.|
+  |5|                                             |Sense the paper.|
+  |6|                                             |Moving the pen for different patterns.|
+  |7|                                             |Draw multiple patterns.|
+  |8|                                             |Switching to different colours in the machine.|
+  |9|                                             |Storing of ink in the pen.|
+  |10|                                            |Filling the colour in the Drawing or patterns.|
+  |11|                                            |Draw different shapes.|
+  |12|                                            |Display the pattern.|
+  |13|                                            |Rotate the paper.|
+  |14|                                            |Move to next position after each pattern.|
+  |15|                                            |Move to its original position after completion of pattern.|
+  |16|                                            |Stop the movement of the pen after completion of pattern/drawing.|
+  |17|                                            |Indicate the pattern completion.|
+  |18|                                            |Automatic switching off of the machine.|
+		
 			
 			
 			
