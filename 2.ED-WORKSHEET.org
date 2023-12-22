@@ -12,3 +12,26 @@
 |11.|How much of voltage supply is used in  the pattern drawing bot?|12 volts|
 |12.|
 
+
+
+|Problem Definition 1|			
+|The Pattern Drawing is a Semi-Automised Bot, Which is able to Draw Multiple  Patterns, Drawings, Designs etc. The Machine is having a Rectangle Basewhich is made up of Plywood or Cardboard.the machine was invented for the first time in Fifteenth Century .It is a Ecofriendly and it is useful for the Future Generation. It works Fast without any Disturbance and works More Efficiently.|			
+			
+			
+			
+			
+			
+|Problem Definition 2	|		
+|The Pattern Drawing is a Semi-Automised Bot, Which is able to Draw Multiple  Patterns, Drawings, Designs etc. The Machine is having a Rectangle Basewhich is made up of Plywood or Cardboard.the machine was invented for the first time in Fifteenth Century .It is a Ecofriendly and it is useful for the Future Generation. It works Fast without any Disturbance and works More Efficiently. It provides Legimate Benefits to us. It is a light weight machine.|			
+			
+			
+			
+			
+			
+|Problem Definition 3|			
+|The Pattern Drawing is a Semi-Automised Bot, Which is able to Draw Multiple  Patterns, Drawings, Designs etc. The Machine is having a Rectangle Basewhich is made up of Plywood or Cardboard.the machine was invented for the first time in Fifteenth Century .It is a Ecofriendly and it is useful for the Future Generation. It works Fast without any Disturbance and works More Efficiently. It provides Legimate Benefits to us.It is a light weight machine.It is having 2ft* 2Ft*2Ft measurements.It can draw one pattern per cycle.It is connected to 2-3 DC Motors.It is connected to 5 volt supply.The pattern drawing Machine can draw only in Three colours.The weight of the Bot should not exceed 5kg. The cost of the Pattern Drawing bot should not exceed more than 5000 Rupees.The Machine takes 4-5 Minutes to complete one pattern.|			
+			
+			
+			
+			
+			
