@@ -1,2 +1,11 @@
-|Bill of Materials|
-|Electrical components|Mechanical components|
+|Bill of Materials|                                    |           |
+|Electrical components|                                |   Mechanical components|
+||                                                                   materials |specifications|
+|Aurdino IDE|                                                    1. Foam Sheet |380mm x 10mm|
+| jumper wires                                                              |2.clamps|1 inch|
+| dc motor                                                             |3.nuts and bolts|5mm|
+|                                                              |4.acralyic sheet||
+|                                                              |5.Plastic square pipe|5 inch|
+| |6.double tape||
+||7.gum||
+
