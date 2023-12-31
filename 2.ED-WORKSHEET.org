@@ -51,6 +51,24 @@
   |16|                                            |Stop the movement of the pen after completion of pattern/drawing.|
   |17|                                            |Indicate the pattern completion.|
   |18|                                            |Automatic switching off of the machine.|
+
+				
+	                             |Activity 4 - Selection of means for each concepts	|		
+|Subfunctions|	Concept 1|	Concept 2|	Concept 3|	Concept 4||
+|Material for Drawing	|Paper	|Wood	|Plastic| Sheet	|Metal||
+				
+|Means of working	|Electricity	|Cell|	Battery|	|
+				
+|Pattern Drawn|	Shapes|	Mandalas|	Sketching|	Drawing||
+				
+|Pens used|	Markers|	Sketch pens	|Pencils	|Ball pens||
+				
+|Model|	Stand	|Spirograph	|Harmonograph	|Robot||
+
+
+|FUNCTION TREE|
+![image](https://github.com/D-Division-2023-24-Odd/Repo-10/assets/146411158/d034a797-b6e9-46bd-8cf6-71fd0f12f852)
+
 		
 			
 			
