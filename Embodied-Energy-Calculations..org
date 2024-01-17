@@ -1,0 +1,4 @@
+|Consumption| Specification as per BOM||| Quantity|   Total   || Unit embodied energy||| Total embodied energy|
+|------------------------------------------------------------------------------------------------------------------|
+||Length|Width|Thickness|volume||Weight|MJ/m^3|MJ/Kg|||MJ|
+|Acralyic sheet|||0.002|0.001||1|0.0001|0.011||117|5.47|
