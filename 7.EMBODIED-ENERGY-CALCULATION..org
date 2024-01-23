@@ -1,6 +1,11 @@
 |Consumable| Lenght(M)|Width(m)|Thickness(m)|Volume(m^3)|Weight(Kg)|Quantity|TotalVolume(m^3)|Weight(Kg)|MJ/cm^3|Total embodied energy=MJ|
 |Foam Sheet|||0.008|0.0009||1|0.0009|0.076||85|6.50|
-Foam Sheet|||0.008|0.0009||1|0.0009|0.076||85|6.50|
-Foam Sheet(Disk 2)|||0.008|0.0005||1|0.0005|0.0425||85|3.61|
-Acralyic Sheet|||0.006|0.0004||1|0.0004|0.0468||177|5.47|
-Acralyic sheet gear|||0.002|0.0001||1|0.0001|0.011||177|1.368|
+|Foam Sheet|||0.008|0.0009||1|0.0009|0.076||85|6.50|
+|Foam Sheet(Disk 2)|||0.008|0.0005||1|0.0005|0.0425||85|3.61|
+|Acralyic Sheet|||0.006|0.0004||1|0.0004|0.0468||177|5.47|
+|Acralyic sheet gear|||0.002|0.0001||1|0.0001|0.011||177|1.368|
+|Foam Sheet ring|||0.0005|||1|0.0005|0.0425||85|3.61|
+|Aluminium channel|0.1|0.008|0.001||||
+|Plastic Square pipe|0.1|0.006|0.002|0.00006||1|0.0005|86|0.043|
+|Foam sheet (stand legs)|0.5|0.02|0.01|0.0001||8|0.0008|0.068|85|5.78|
+|L-Clamp||||0.00002||2||0.00004||205||0.000824|
